@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="./marcos-terminal.svg" alt="Marcos Paes: Sasuke animado em ASCII e resumo estilo neofetch" width="100%" />
-</p>
+<picture>
+  <source media="(max-width: 640px)" srcset="./marcos-terminal-mobile.svg" />
+  <img src="./marcos-terminal.svg" width="100%" alt="Marcos Paes | Dados e Machine Learning. Onda, xícara de café com vapor, emblema da SEELE e sol vermelho com nuvens sobre o mar em ASCII 3D. Pesquisa em visão computacional e otimização no LAIR, Ifes." />
+</picture>
 
 <p align="center">
   <a href="mailto:marcosampaes@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
